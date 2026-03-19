@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="heart-stars" aria-hidden="true"></div>
+<div class="quote-layer">
+  <div class="quote">“A gentle equation where each number blushes into tomorrow.”</div>
+  <div class="quote">“Let every answer be a soft whisper of possibility.”</div>
+</div>
+<div class="calculator">
+<div class="topbar">
+<div class="actions">
+<button data-action="toggle-history">History <span id="history-count" class="badge"></span></button>
+<button data-action="copy-result">Copy</button>
+<div class="themes">
+<button class="theme-swatch" data-theme="aurora" title="Aurora"></button>
+<button class="theme-swatch" data-theme="sunset" title="Sunset"></button>
+<button class="theme-swatch" data-theme="deep-romance" title="Deep Romance"></button>
+</div>
+</div>
+</div>
+<div class="display">
+<div id="history"></div>
+<div id="current">0</div>
+</div>
+<div class="keys">
+<button data-action="clear">AC</button>
+<button data-action="delete">DEL</button>
+<button data-action="percent">%</button>
+<button data-action="divide">/</button>
+<button data-digit="7">7</button>
+<button data-digit="8">8</button>
+<button data-digit="9">9</button>
+<button data-action="multiply">*</button>
+<button data-digit="4">4</button>
+<button data-digit="5">5</button>
+<button data-digit="6">6</button>
+<button data-action="subtract">-</button>
+<button data-digit="1">1</button>
+<button data-digit="2">2</button>
+<button data-digit="3">3</button>
+<button data-action="add">+</button>
+<button data-digit="0" class="span-2">0</button>
+<button data-digit=".">.</button>
+<button data-action="equals">=</button>
+</div>
+</div>
+<div id="history-panel" class="history-panel">
+<div class="history-head">
+<div class="title">History</div>
+<div class="tools">
+<button data-action="go-back">Back</button>
+<button data-action="toggle-pin">Pin Latest</button>
+<button data-action="clear-history">Clear</button>
+</div>
+</div>
+<div id="history-pinned" class="history-pinned hidden">
+<div class="pinned-title">Pinned Latest</div>
+<div class="pinned-body">
+<div class="pinned-expr"></div>
+<div class="pinned-res"></div>
+</div>
+</div>
+<ul id="history-list"></ul>
+</div>
+<script src="logic.js"></script>
+</body>
+</html>
